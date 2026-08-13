@@ -1,4 +1,3 @@
-from src.models.base import BaseForecastModel
 from src.models.lgbm_regression_model import LGBMRegressionModel
 from src.models.hierarchical_wrapper import WrapperHierarchicalRegressionModel
 
